@@ -1,4 +1,4 @@
-## Javascore Addresses
+## ICON Addresses
 ### Berlin Testnet
 1. **ibc-core** 
    ```cxfb7563611a92349d53f60fadad4f90291490eeca```
