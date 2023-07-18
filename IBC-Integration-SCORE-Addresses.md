@@ -26,6 +26,6 @@
 2. **lightclient**
    ```archway1l574xlh6rx65mh90t5hyfaccnnf47zf84cfv8nkh3j9hfzc7hgysszce8r```
 3. **xcall-connection**
-   ```archway1u0en6hxatrsn6lxmu3tvh6sjlsdrdx6rc9uwrpya9x8gr6hffwusuy8lmt```
+   ```archway1j4wzgdglhqct5vezp3utf8c9z4gk8phujedqqyvsm9k33ql0yxrs5fyn7v```
 4. **xcall-multi**
-   ```archway1ff7wx3s8y539g56mzzylyy4h6sgxtuy47dex8uls082vpm6cq4mswy78rq```
+   ```archway19adgcdqr8p6a848ga5xacttnpkr69p0ylmuwxde03m86fmckce7sj2rvkx```
