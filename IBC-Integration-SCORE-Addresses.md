@@ -18,3 +18,14 @@
    ```cx8a4cca9aadcfc6f3f45984d3904f1b744ad82466```
 9. **xcall-multi-protocol**
    ```cxc03ff5cbe2e0927774f5b0b9e73f331840cc0b8b```
+
+## Archway Address
+### Contastine Network
+1. **ibc**
+   ```archway1yq2c22he9lvrxjw0dzqc0au5e2mshhwwgk2vhzy50ys40nduvzysly38n3```
+2. **lightclient**
+   ```archway1l574xlh6rx65mh90t5hyfaccnnf47zf84cfv8nkh3j9hfzc7hgysszce8r```
+3. **xcall-connection**
+   ```archway1u0en6hxatrsn6lxmu3tvh6sjlsdrdx6rc9uwrpya9x8gr6hffwusuy8lmt```
+4. **xcall-multi**
+   ```archway1ff7wx3s8y539g56mzzylyy4h6sgxtuy47dex8uls082vpm6cq4mswy78rq```
