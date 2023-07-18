@@ -20,7 +20,7 @@
    ```cxc03ff5cbe2e0927774f5b0b9e73f331840cc0b8b```
 
 ## Archway Address
-### Contastine Network
+### Constantine-3 Network
 1. **ibc**
    ```archway1yq2c22he9lvrxjw0dzqc0au5e2mshhwwgk2vhzy50ys40nduvzysly38n3```
 2. **lightclient**
