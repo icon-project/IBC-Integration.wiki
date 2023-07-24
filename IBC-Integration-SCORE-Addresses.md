@@ -11,7 +11,7 @@
 
 ## Archway Address
 ### Constantine-3 Network
-1. **ibc**
+1. **ibc-core**
    ```archway1yq2c22he9lvrxjw0dzqc0au5e2mshhwwgk2vhzy50ys40nduvzysly38n3```
 2. **icon-lightclient**
    ```archway1l574xlh6rx65mh90t5hyfaccnnf47zf84cfv8nkh3j9hfzc7hgysszce8r```
