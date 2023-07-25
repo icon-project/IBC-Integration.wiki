@@ -14,7 +14,7 @@
 1. **ibc-core**
    ```archway1yq2c22he9lvrxjw0dzqc0au5e2mshhwwgk2vhzy50ys40nduvzysly38n3```
 2. **icon-lightclient**
-   ```archway1l574xlh6rx65mh90t5hyfaccnnf47zf84cfv8nkh3j9hfzc7hgysszce8r```
+   ```archway12rcs62g8un5sys07usnu0nnc27cjw63zu7hxc9v6hm8yw2f95s8qm8e9lg```
 3. **xcall-connection**
    ```archway1j4wzgdglhqct5vezp3utf8c9z4gk8phujedqqyvsm9k33ql0yxrs5fyn7v```
 4. **xcall**
