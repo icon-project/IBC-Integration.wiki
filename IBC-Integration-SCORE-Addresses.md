@@ -12,10 +12,10 @@
 ## Archway Address
 ### Constantine-3 Network
 1. **ibc-core**
-   ```archway1yq2c22he9lvrxjw0dzqc0au5e2mshhwwgk2vhzy50ys40nduvzysly38n3```
+   ```archway1fyvz0h8uzwej9z2xmuepcfqzj64dfymesa2ruuud97evgdtjnvssn8rhh4```
 2. **icon-lightclient**
-   ```archway12rcs62g8un5sys07usnu0nnc27cjw63zu7hxc9v6hm8yw2f95s8qm8e9lg```
+   ```archway12ygayf0k42qqfdnk5ud3vke5u04l7ncsx8t6htnmsf0ngxf6ddaqch8zny```
 3. **xcall-connection**
-   ```archway1j4wzgdglhqct5vezp3utf8c9z4gk8phujedqqyvsm9k33ql0yxrs5fyn7v```
+   ```archway17q594kcgs9frvl7mrts7aaxwg4p6cueugpgdg3h3mhgglpt07y8q53g2tx```
 4. **xcall**
-   ```archway19adgcdqr8p6a848ga5xacttnpkr69p0ylmuwxde03m86fmckce7sj2rvkx```
+   ```archway1kf3d29kvaqklzm6zr0cwp0lg727esh9j3556st999yxqz0kdalxq08lfuu```
