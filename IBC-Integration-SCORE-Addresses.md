@@ -9,6 +9,9 @@
 4. **xcall**
    ```cxc03ff5cbe2e0927774f5b0b9e73f331840cc0b8b```
 
+### Berlin Network ID
+`0x7.icon`
+
 ## Archway Address
 ### Constantine-3 Network
 1. **ibc-core**
