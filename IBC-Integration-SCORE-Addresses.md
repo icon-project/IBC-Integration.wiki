@@ -15,13 +15,13 @@
 ## Archway Address
 ### Constantine-3 Network
 1. **ibc-core**
-   ```archway1fyvz0h8uzwej9z2xmuepcfqzj64dfymesa2ruuud97evgdtjnvssn8rhh4```
+   ```archway1ahplgd4nzzvqcpjjgaekauecac6yvfx52kzn2u7xeawhtutawuusrf628n```
 2. **icon-lightclient**
-   ```archway12ygayf0k42qqfdnk5ud3vke5u04l7ncsx8t6htnmsf0ngxf6ddaqch8zny```
+   ```archway1gf67ztzqun3m9262wgs0xdnzfch4mfjhvyjh87uvh88w5vu64fcqr77fw8```
 3. **xcall-connection**
-   ```archway17q594kcgs9frvl7mrts7aaxwg4p6cueugpgdg3h3mhgglpt07y8q53g2tx```
+   ```archway14zylrd8xdhkfg6u33lnwrkk6jqemy9u6eqef4pxkgag89jlktr0serdckd```
 4. **xcall**
-   ```archway1kf3d29kvaqklzm6zr0cwp0lg727esh9j3556st999yxqz0kdalxq08lfuu```
+   ```archway1fhhc88hmmgkeh622yegmp305qrx50hgeca35uxqtk69thke79esqa6fh8a```
 
 ### Archway Network ID 
 ```archway```
