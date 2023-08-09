@@ -1,1 +1,1 @@
-Welcome to the IBC-Integration wiki!
+Welcome to the IBC-Integration wiki for ICON!
