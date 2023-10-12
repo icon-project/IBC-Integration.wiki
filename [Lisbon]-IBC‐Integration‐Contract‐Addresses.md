@@ -12,4 +12,11 @@
 - **Xcall-Connection**: `archway1jac5l0mh0zygety4yh8r8qux8r3u3dxnkfjq6ur9djvrwhz8ddwqygsf9l`
 - **Xcall-Multi**: `archway1h04c8eqr99dnsw6wqx80juj2vtuxth70eh65cf6pnj4zan6ms4jqshc5wk`
 
+
+## Pion Testnet [ Neutron ]
+- **IBC Contract**: `neutron1nrxr68ca72pl6rvkj27jxddt6wf9cnqy6zamtfnn7wcm6dxneugq26xxw7`
+- **Icon Light Client**: `neutron1g0utvxt8hrwma6mw9qdrmew7qu4hjt5qwjhq5wa7hq3jafvwv4zszh8uks`
+- **Xcall-Connection**: `neutron155tl944k8e5rrlgcp5m2eekv027m6f4fz6re2ayyf0hz8d64fwuswpdgjj`
+- **Xcall-Multi**: `neutron164uehrt5zp6y9atz3x595zwad2vtk7gr5tpvmnj8nqqlc9a0g4xs4sqg0m`
+
 Feel free to use this information for your development and testing on the respective testnets.
