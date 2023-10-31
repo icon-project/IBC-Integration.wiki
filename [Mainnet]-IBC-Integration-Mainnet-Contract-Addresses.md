@@ -12,4 +12,11 @@
 - **Xcall-Connection**: `archway1f68v03g2646z7wk9h9sy5uxhztajcrdgwvdrsftyp4448h067v0shn6l5w`
 - **Xcall-Multi**: `archway19hzhgd90etqc3z2qswumq80ag2d8het38r0al0r4ulrly72t20psdrpna6`
 
-Feel free to use this information for your development on icon and archway mainnet.
+
+## Neutron Mainnet
+- **IBC Contract**: `neutron1fsxayjp6djfk00v9m79fuuku885a4c6kz7sj9wn0yw0wv4luntmq00rty5`
+- **Icon Light Client**: `neutron1ua2qzyc3nt23068p7l642f5wc62nl6pe95h8g23zd8v5u62rzvks7s2aa3`
+- **Xcall-Connection**: `neutron1g28ca6axwkar5fuhhfcgua2807njh795nvrz6qf75u3xpv805y7sugakf9`
+- **Xcall-Multi**: `neutron1gfmvnlrpd6mu7p254udqvky6r2nu3dq0p82yc7jg8ytq6ku2lzhstk8c3t`
+
+Feel free to use this information for your development on icon, archway and neutron mainnet.
