@@ -6,12 +6,17 @@
 - **Xcall-Connection**: `cx6f86ed848f9f0d03ba1220811d95d864c72da88c`
 - **Xcall-Multi**: `cxa07f426062a1384bdd762afa6a87d123fbc81c75`
 
+### Berlin Network ID
+`0x1.icon`
+
 ## Archway Mainnet
 - **IBC Contract**: `archway1rujqm6c555jv4zaa6q0x0fcc7mk4ca4zgyg9gt3xhzzw0933g63qk4v0zl`
 - **Icon Light Client**: `archway17nafxrvkffc0k955vglzu4jyw92lkh34nh5m2wgm9wvvfac0v7sqa057es`
 - **Xcall-Connection**: `archway1f68v03g2646z7wk9h9sy5uxhztajcrdgwvdrsftyp4448h067v0shn6l5w`
 - **Xcall-Multi**: `archway19hzhgd90etqc3z2qswumq80ag2d8het38r0al0r4ulrly72t20psdrpna6`
 
+### Archway Network ID 
+```archway-1```
 
 ## Neutron Mainnet
 - **IBC Contract**: `neutron1fsxayjp6djfk00v9m79fuuku885a4c6kz7sj9wn0yw0wv4luntmq00rty5`
@@ -19,4 +24,6 @@
 - **Xcall-Connection**: `neutron1gfmvnlrpd6mu7p254udqvky6r2nu3dq0p82yc7jg8ytq6ku2lzhstk8c3t`
 - **Xcall-Multi**: `neutron1g28ca6axwkar5fuhhfcgua2807njh795nvrz6qf75u3xpv805y7sugakf9`
 
+### Neutron Network ID 
+```neutron-1```
 Feel free to use this information for your development on icon, archway and neutron mainnet.
