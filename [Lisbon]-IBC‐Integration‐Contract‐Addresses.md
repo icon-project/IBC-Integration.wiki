@@ -6,12 +6,17 @@
 - **Xcall-Connection**: `cx7acee950ca6ca031c6e491ba9e0117d97ff48f55`
 - **Xcall-Multi**: `cx15a339fa60bd86225050b22ea8cd4a9d7cd8bb83`
 
+### Berlin Network ID
+`0x2.icon`
+
 ## Constantine Testnet [ Archway ]
 - **IBC Contract**: `archway1g50cyunyu38lfvx38ehwuwur9na7r4lfkthhwrr8j54ays68y46q292w0e`
 - **Icon Light Client**: `archway1xq67rqesdvyn7lguksev0epmpm7jnc5rf878p44ua7j0e50peppsva7hph`
 - **Xcall-Connection**: `archway1jac5l0mh0zygety4yh8r8qux8r3u3dxnkfjq6ur9djvrwhz8ddwqygsf9l`
 - **Xcall-Multi**: `archway1h04c8eqr99dnsw6wqx80juj2vtuxth70eh65cf6pnj4zan6ms4jqshc5wk`
 
+### Archway Network ID 
+```archway```
 
 ## Pion Testnet [ Neutron ]
 - **IBC Contract**: `neutron1nrxr68ca72pl6rvkj27jxddt6wf9cnqy6zamtfnn7wcm6dxneugq26xxw7`
@@ -19,4 +24,6 @@
 - **Xcall-Connection**: `neutron155tl944k8e5rrlgcp5m2eekv027m6f4fz6re2ayyf0hz8d64fwuswpdgjj`
 - **Xcall-Multi**: `neutron164uehrt5zp6y9atz3x595zwad2vtk7gr5tpvmnj8nqqlc9a0g4xs4sqg0m`
 
+### Neutron Network ID 
+```neutron```
 Feel free to use this information for your development and testing on the respective testnets.
