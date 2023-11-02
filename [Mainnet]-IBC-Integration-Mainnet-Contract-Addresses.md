@@ -6,7 +6,7 @@
 - **Xcall-Connection**: `cx6f86ed848f9f0d03ba1220811d95d864c72da88c`
 - **Xcall-Multi**: `cxa07f426062a1384bdd762afa6a87d123fbc81c75`
 
-### Berlin Network ID
+### Mainnet Network ID
 `0x1.icon`
 
 ## Archway Mainnet
