@@ -37,5 +37,5 @@
 4. **xcall**
    ```neutron15a3x0zhayfnzlktplm4v0lfzl5gna42j0m4sf7flkclpsg3wxjsqz8jcnk```
 
-### Archway Network ID 
+### Neutron Network ID 
 ```neutron```
