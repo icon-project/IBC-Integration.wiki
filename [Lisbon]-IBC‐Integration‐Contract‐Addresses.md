@@ -6,7 +6,7 @@
 - **Xcall-Connection**: `cx7acee950ca6ca031c6e491ba9e0117d97ff48f55`
 - **Xcall-Multi**: `cx15a339fa60bd86225050b22ea8cd4a9d7cd8bb83`
 
-### Berlin Network ID
+### Lisbon Network ID
 `0x2.icon`
 
 ## Constantine Testnet [ Archway ]
