@@ -37,8 +37,8 @@
 4. **xcall**
    ```inj1saz7egwac8uxfwprddnaef66804r7r9gswu5p8```
 
-### Archway Network ID 
-```archway```
+### Injective Network ID 
+```injective```
 
 ## Neutron Address
 ### Pion Network
