@@ -26,6 +26,20 @@
 ### Archway Network ID 
 ```archway```
 
+## Injective Address
+### injective-888 Network
+1. **ibc-core**
+   ```inj1nyez9yhr9dq63ywn8jsh4dwdh5wa398fx0wsnx```
+2. **icon-lightclient**
+   ```inj1dhff2uf89z6dgmxkzlevsc596dwdrutz3z47eh```
+3. **xcall-connection**
+   ```inj10e7e33fd25xretv9t5g0tkshzfjdet8hq5mv6g```
+4. **xcall**
+   ```inj1saz7egwac8uxfwprddnaef66804r7r9gswu5p8```
+
+### Archway Network ID 
+```archway```
+
 ## Neutron Address
 ### Pion Network
 1. **ibc-core**
