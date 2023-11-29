@@ -25,6 +25,6 @@
 - **Xcall-Multi**: `neutron1g28ca6axwkar5fuhhfcgua2807njh795nvrz6qf75u3xpv805y7sugakf9`
 
 ### Neutron Network ID 
-```pion-1``` 
+```neutron-1``` 
 
 Feel free to use this information for your development on icon, archway and neutron mainnet.
