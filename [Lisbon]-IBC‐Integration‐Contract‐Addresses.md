@@ -27,4 +27,11 @@
 ### Neutron Network ID 
 ```neutron```
 
+### Injectve Network ID 
+```injective ```
+- **IBC Contract**: `inj1k5nwz0ctk98k7zwn95jjy2klhfpgufklnt0sgq`
+- **Icon Light Client**: `inj1g9w4jnhvc30k7lurk7aa27g5zs0fnmfg8yq3x7`
+- **Xcall-Connection**: `inj1mxqp64mphz2t79hz7dr4xl9593v7mrpy3srehm`
+- **Xcall-Multi**: `inj1k5nwz0ctk98k7zwn95jjy2klhfpgufklnt0sgq `
+
 Feel free to use this information for your development and testing on the respective testnets.
