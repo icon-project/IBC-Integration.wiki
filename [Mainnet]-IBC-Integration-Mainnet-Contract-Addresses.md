@@ -32,7 +32,7 @@
 - **IBC Contract**: `inj14980ljp04rfcw67lzk0whmjwyt67xt2m3smk8q `
 - **Icon Light Client**: `inj1asgp62xyg8sx7cj2j30qjxmdng5z59jxkj72rv `
 - **Xcall-Connection**: `inj15jcde723hrm5f4fx3r2stnq59jykt2askud8ht `
-- **Xcall-Multi**: `inj1sc8jqug4pz7uytlnya5s3zq22p93wth2glw8e4 `
+- **Xcall-Multi**: `inj177fx40l0g3jqmtmmuyl2zhrjvhr3knvthlr0ul `
 
 ### Injective Network ID 
 ```injective-1``` 
