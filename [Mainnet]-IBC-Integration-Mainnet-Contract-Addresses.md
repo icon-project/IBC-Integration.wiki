@@ -37,4 +37,7 @@
 ### Injective Network ID 
 ```injective-1``` 
 
+## Avalanche
+- **Xcall-Multi**: `0xfC83a3F252090B26f92F91DFB9dC3Eb710AdAf1b`
+
 Feel free to use this information for your development on icon, archway, neutron, and injective mainnet.
