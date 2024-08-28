@@ -37,4 +37,14 @@
 ### Injectve Network ID 
 ```injective ```
 
+### Nibiru Testnet 
+```nibiru ```
+- **IBC Contract**: `nibi1vcfs4zts0parrcrn98amz4trsx5pe0d0rzws0zwpp4e6tqkyucyqrxlxc3`
+- **Icon Light Client**: `nibi1suwztdsa9sm55fluhqr5skaew5rmp8rncdxmqrc5g0sv3tpuwefszhrmh9`
+- **Xcall-Connection**: `nibi1vppw97mvkr2qe044qrvf2gqvax57yu0wm6spmqxgyeunnkknqleqaz6rgp`
+- **Xcall-Multi**: `nibi1587jxndggj0adfnftlsj2z5jlv29983xrw925kdypsgsamh5muyqvvltgt `
+
+### Nibiru Network ID 
+```nibiru ```
+
 Feel free to use this information for your development and testing on the respective testnets.
