@@ -23,7 +23,7 @@
 - **Multisig**: `inj106a2du88j03xs8hry5gjd8nj79rkfkdaxgh4r9`
 - **Member**: `inj1eexqlzdfnzq3fjpzczmfg9zvmfkzl0sl024y6f`
 
-### Testnet
+## Testnet
 ---
 
 ### EVM
